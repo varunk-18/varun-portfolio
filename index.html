@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varun Khandelwal — Frontend Developer & UI/UX Engineer</title>
+<meta name="description" content="Varun Khandelwal — Frontend Developer specializing in responsive, pixel-perfect interfaces, POS systems, dashboards and e-commerce experiences.">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- Bootstrap 5 -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+
+<!-- AOS -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+<!-- Custom CSS -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= LOADER ================= -->
+<div class="loader" id="loader">
+  <div class="loader-inner">
+    <span class="loader-bracket">&lt;</span>
+    <span class="loader-name">VK</span>
+    <span class="loader-bracket">/&gt;</span>
+  </div>
+  <div class="loader-bar"><span></span></div>
+</div>
+
+<!-- ================= CURSOR GLOW ================= -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ================= SCROLL PROGRESS ================= -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ================= NAVBAR ================= -->
+<nav class="navbar navbar-expand-lg fixed-top custom-navbar" id="mainNav">
+  <div class="container">
+    <a class="navbar-brand brand-logo" href="#hero">
+      <span class="brand-mark">&lt;VK/&gt;</span>
+    </a>
+    <button class="navbar-toggler" type="button" id="menuToggle" aria-label="Toggle navigation">
+      <span class="toggle-line"></span>
+      <span class="toggle-line"></span>
+      <span class="toggle-line"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navContent">
+      <ul class="navbar-nav ms-auto nav-links">
+        <li class="nav-item"><a class="nav-link" href="#hero"><span class="nav-index">00</span>Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#about"><span class="nav-index">01</span>About</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills"><span class="nav-index">02</span>Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#experience"><span class="nav-index">03</span>Experience</a></li>
+        <li class="nav-item"><a class="nav-link" href="#projects"><span class="nav-index">04</span>Projects</a></li>
+        <li class="nav-item"><a class="nav-link" href="#resume"><span class="nav-index">05</span>Resume</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact"><span class="nav-index">06</span>Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-hire d-none d-lg-inline-flex">Hire Me</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header class="hero-section" id="hero">
+  <div class="hero-bg">
+    <canvas id="particleCanvas"></canvas>
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+    <div class="hero-grid"></div>
+  </div>
+
+  <div class="container hero-container">
+    <div class="row align-items-center">
+      <div class="col-lg-7 order-2 order-lg-1" data-aos="fade-up">
+        <p class="eyebrow"><span class="eyebrow-dot"></span>Available for new opportunities</p>
+        <h1 class="hero-title">Hi, I'm <span class="text-gradient">Varun Khandelwal</span></h1>
+        <h2 class="hero-subtitle">
+          I build <span class="typed-text" id="typedText"></span><span class="cursor-blink">|</span>
+        </h2>
+        <p class="hero-desc">
+          UI Developer with 3+ years of experience designing and building responsive, pixel-perfect,
+          mobile-first interfaces — from POS and kiosk systems to admin dashboards and Shopify storefronts.
+          I turn Figma designs into fast, accessible, production-ready front-ends.
+        </p>
+        <div class="hero-btns">
+          <a href="assets/pdf/varun-cv.pdf" download class="btn btn-primary-glow">
+            <i class="fa-solid fa-download"></i> Download Resume
+          </a>
+          <a href="#projects" class="btn btn-outline-glass">
+            <i class="fa-solid fa-diagram-project"></i> View Projects
+          </a>
+          <a href="#contact" class="btn btn-text-link">
+            Hire Me <i class="fa-solid fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-number" data-count="3">0</span><span class="stat-plus">+</span>
+            <p>Years Experience</p>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-number" data-count="15">0</span><span class="stat-plus">+</span>
+            <p>Projects Delivered</p>
+          </div>
+          <div class="hero-stat">
+            <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+            <p>Tools & Platforms</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-lg-5 order-1 order-lg-2 text-center" data-aos="fade-left">
+        <div class="hero-photo-wrap">
+          <div class="photo-ring"></div>
+          <img src="assets/images/varun.jpg" alt="Varun Khandelwal — Frontend Developer" class="hero-photo">
+          <span class="photo-badge photo-badge-1"><i class="fa-brands fa-react"></i></span>
+          <span class="photo-badge photo-badge-2"><i class="fa-brands fa-html5"></i></span>
+          <span class="photo-badge photo-badge-3"><i class="fa-brands fa-shopify"></i></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span></span>
+  </a>
+</header>
+
+<main>
+
+<!-- ================= ABOUT ================= -->
+<section class="section about-section" id="about">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">01 — About</p>
+    <h2 class="section-title" data-aos="fade-up">The developer behind the pixels</h2>
+
+    <div class="row align-items-center g-5 mt-3">
+      <div class="col-lg-5" data-aos="fade-right">
+        <div class="about-photo-frame">
+          <img src="assets/images/varun.jpg" alt="Varun Khandelwal" class="about-photo">
+          <div class="about-frame-corner tl"></div>
+          <div class="about-frame-corner br"></div>
+        </div>
+      </div>
+      <div class="col-lg-7" data-aos="fade-left">
+        <p class="about-text">
+          I'm a UI Developer based in Indore, India, with over three years of experience designing,
+          developing, and optimizing responsive, user-centric, high-performance web applications using
+          HTML5, CSS3, Bootstrap, JavaScript, and React.js.
+        </p>
+        <p class="about-text">
+          I specialize in building pixel-perfect, mobile-first solutions — POS systems, kiosk interfaces,
+          admin dashboards, and scalable e-commerce front-ends — aligned with modern UI/UX principles.
+          I'm equally comfortable converting a Figma file into a component library or customizing a Shopify
+          theme's Liquid architecture for a client's storefront.
+        </p>
+        <p class="about-text">
+          Beyond code, I care about cross-browser consistency, accessibility, and performance — because a
+          beautiful interface only matters if everyone can use it, fast.
+        </p>
+
+        <div class="row about-info mt-4">
+          <div class="col-sm-6">
+            <div class="info-item">
+              <i class="fa-solid fa-graduation-cap"></i>
+              <div>
+                <h6>Education</h6>
+                <p>PGDCA, Makhanlal Chaturvedi National University</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="info-item">
+              <i class="fa-solid fa-location-dot"></i>
+              <div>
+                <h6>Based in</h6>
+                <p>Indore, Madhya Pradesh, India</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="info-item">
+              <i class="fa-solid fa-briefcase"></i>
+              <div>
+                <h6>Currently</h6>
+                <p>Web Designer @ Alcyone Technologies</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-sm-6">
+            <div class="info-item">
+              <i class="fa-solid fa-language"></i>
+              <div>
+                <h6>Languages</h6>
+                <p>Hindi (Fluent), English (Professional)</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section class="section skills-section" id="skills">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">02 — Skills</p>
+    <h2 class="section-title" data-aos="fade-up">Tools I build with</h2>
+    <p class="section-sub" data-aos="fade-up">A frontend toolkit sharpened across POS systems, dashboards, and e-commerce builds.</p>
+
+    <div class="row mt-5 g-4">
+      <div class="col-lg-6" data-aos="fade-up">
+        <h5 class="skill-group-title"><i class="fa-solid fa-code"></i> Frontend Development</h5>
+        <div class="skill-bars" id="frontendSkills"></div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+        <h5 class="skill-group-title"><i class="fa-solid fa-toolbox"></i> Tools & Platforms</h5>
+        <div class="tool-grid" id="toolGrid"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section class="section experience-section" id="experience">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">03 — Experience</p>
+    <h2 class="section-title" data-aos="fade-up">Where I've worked</h2>
+
+    <div class="timeline mt-5" id="timelineContainer"></div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section projects-section" id="projects">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">04 — Projects</p>
+    <h2 class="section-title" data-aos="fade-up">Selected work</h2>
+    <p class="section-sub" data-aos="fade-up">Live client builds across Shopify, WordPress, React and Wix.</p>
+
+    <div class="row mt-4 g-4" id="projectsGrid"></div>
+  </div>
+</section>
+
+<!-- ================= ACHIEVEMENTS ================= -->
+<section class="section achievements-section" id="achievements">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">05 — Achievements</p>
+    <h2 class="section-title" data-aos="fade-up">Numbers & milestones</h2>
+
+    <div class="row mt-5 g-4 text-center">
+      <div class="col-6 col-md-3" data-aos="zoom-in">
+        <div class="achieve-card">
+          <span class="achieve-number" data-count="15">0</span><span class="stat-plus">+</span>
+          <p>Live Projects</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="100">
+        <div class="achieve-card">
+          <span class="achieve-number" data-count="3">0</span><span class="stat-plus">+</span>
+          <p>Years Experience</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="200">
+        <div class="achieve-card">
+          <span class="achieve-number" data-count="25">0</span><span class="stat-plus">%</span>
+          <p>Faster Dev Cycles</p>
+        </div>
+      </div>
+      <div class="col-6 col-md-3" data-aos="zoom-in" data-aos-delay="300">
+        <div class="achieve-card">
+          <span class="achieve-number" data-count="3">0</span>
+          <p>Certifications</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="row mt-5 g-4">
+      <div class="col-md-4" data-aos="fade-up">
+        <div class="cert-card">
+          <i class="fa-solid fa-certificate"></i>
+          <h6>PGDCA</h6>
+          <p>Post Graduate Diploma in Computer Applications</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+        <div class="cert-card">
+          <i class="fa-solid fa-leaf"></i>
+          <h6>National Workshop on Ecology & Environment</h6>
+          <p>Environmental studies certification</p>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+        <div class="cert-card">
+          <i class="fa-solid fa-award"></i>
+          <h6>World Ozone Day Camp</h6>
+          <p>Environmental awareness recognition</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESUME ================= -->
+<section class="section resume-section" id="resume">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">06 — Resume</p>
+    <h2 class="section-title" data-aos="fade-up">My full story, on paper</h2>
+
+    <div class="row mt-5 align-items-center g-5">
+      <div class="col-lg-6" data-aos="fade-right">
+        <div class="resume-preview-card">
+          <div class="resume-preview-header">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="resume-preview-body">
+            <h4>Varun Khandelwal</h4>
+            <p class="resume-role">Frontend Developer</p>
+            <div class="resume-line w-75"></div>
+            <div class="resume-line w-100"></div>
+            <div class="resume-line w-90"></div>
+            <div class="resume-line w-60"></div>
+            <div class="resume-tags">
+              <span>HTML5</span><span>CSS3</span><span>React</span><span>Bootstrap</span><span>Shopify</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-6" data-aos="fade-left">
+        <h3 class="resume-side-title">Ready to bring precision UI to your team</h3>
+        <p class="about-text">
+          Download my complete resume for a detailed breakdown of my experience at Alcyone Technologies
+          and Pixler IT Solutions, technical skills, and education.
+        </p>
+        <a href="assets/pdf/varun-cv.pdf" download class="btn btn-primary-glow mt-3">
+          <i class="fa-solid fa-download"></i> Download Resume (PDF)
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <p class="section-eyebrow" data-aos="fade-up">07 — Contact</p>
+    <h2 class="section-title" data-aos="fade-up">Let's build something great</h2>
+    <p class="section-sub" data-aos="fade-up">Have a project in mind? I'd love to hear about it.</p>
+
+    <div class="row mt-5 g-4">
+      <div class="col-lg-4" data-aos="fade-up">
+        <div class="contact-card">
+          <i class="fa-solid fa-phone"></i>
+          <h6>Phone</h6>
+          <a href="tel:+919479528982">+91 94795 28982</a>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-envelope"></i>
+          <h6>Email</h6>
+          <a href="mailto:varunk0618@gmail.com">varunk0618@gmail.com</a>
+        </div>
+        <div class="contact-card">
+          <i class="fa-solid fa-location-dot"></i>
+          <h6>Location</h6>
+          <p>Palsikar Colony, Indore, M.P.</p>
+        </div>
+        <div class="contact-social">
+          <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/repos" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+
+      <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
+        <form class="contact-form" id="contactForm">
+          <div class="row g-3">
+            <div class="col-md-6">
+              <input type="text" class="form-control glass-input" placeholder="Your Name" name="from_name" required>
+            </div>
+            <div class="col-md-6">
+              <input type="email" class="form-control glass-input" placeholder="Your Email" name="from_email" required>
+            </div>
+            <div class="col-12">
+              <input type="text" class="form-control glass-input" 
+              name="subject"  placeholder="Subject">
+            </div>
+            <div class="col-12">
+              <textarea class="form-control glass-input" rows="5" placeholder="Your Message" name="message" required></textarea>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-primary-glow w-100 w-md-auto">
+                <i class="fa-solid fa-paper-plane"></i> Send Message
+              </button>
+              <p class="form-status" id="formStatus"></p>
+            </div>
+          </div>
+        </form>
+
+        <div class="map-placeholder mt-4">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <p>Indore, Madhya Pradesh, India</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <a href="#hero" class="brand-mark footer-logo">&lt;VK/&gt;</a>
+      <p class="footer-tag">Designed & built by Varun Khandelwal</p>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/feed/" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+        <a href="https://github.com/repos" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        <a href="mailto:varunk0618@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://www.instagram.com/varun__kh_/" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <p class="footer-copy">&copy; <span id="year"></span> Varun Khandelwal. All rights reserved.</p>
+  </div>
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+</footer>
+
+<!-- ================= SCRIPTS ================= -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+<script>
+emailjs.init("YOUR_PUBLIC_KEY");
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/ScrollTrigger/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/typed.js/2.1.0/typed.umd.min.js"></script>
+
+<script src="script.js"></script>
+</body>
+</html>
